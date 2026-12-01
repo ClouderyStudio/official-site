@@ -144,7 +144,7 @@ export const studioInfo = {
   ] satisfies Service[],
   stats: [
     { value: '20+', label: '完成项目' },
-    { value: '9+', label: '团队成员' },
+    { value: '10+', label: '团队成员' },
     { value: '3', label: '代表作品' },
   ] satisfies Stat[],
 }
@@ -367,6 +367,17 @@ export const teamMembers: TeamMember[] = [
     bio: '暂无介绍。',
     skills: [],
     avatar: 'https://q1.qlogo.cn/g?b=qq&nk=3539880658&s=640',
+  },
+  {
+    id: 11,
+    name: '桔梗帕兰蒂',
+    role: '音乐制作 & 正式成员',
+    bio: '我是桔梗帕兰蒂，palantico。万事万物，都可以看作在不同技术下所体现出的表象——所以技术不仅是实现创意的工具，还是拓展创作边界的途径，甚至就是作品本身。',
+    skills: ['MusicXML', 'MIDI', 'DAW', '编曲', '乐理'],
+    avatar: 'https://q1.qlogo.cn/g?b=qq&nk=2778696442&s=640',
+    socials: [
+      { platform: '哔哩哔哩', icon: IconBilibili, url: 'https://space.bilibili.com/406355006' },
+    ],
   },
   {
     id: 10,

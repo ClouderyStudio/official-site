@@ -25,6 +25,7 @@ import {
   IconPerson,
   IconPsychology,
   IconPublic,
+  IconQq,
   IconRocketLaunch,
   IconShield,
   IconSportsEsports,
@@ -362,11 +363,14 @@ export const teamMembers: TeamMember[] = [
   },
   {
     id: 8,
-    name: 'Mio',
+    name: '澪小悠',
     role: '正式成员',
-    bio: '暂无介绍。',
-    skills: [],
+    bio: '我是澪小悠，生如草芥 · 灿若星河。一名职校在读学生，现持续学习各类编程语言与工具提升自我。',
+    skills: ['C语言', 'Python', 'Photoshop'],
     avatar: 'https://q1.qlogo.cn/g?b=qq&nk=3539880658&s=640',
+    socials: [
+      { platform: 'QQ', icon: IconQq, url: 'https://wpa.qq.com/msgrd?v=3&uin=3966271157&site=qq&menu=yes' },
+    ],
   },
   {
     id: 11,

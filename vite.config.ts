@@ -15,4 +15,13 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
+  server: {
+    watch: {
+      // Editors that save atomically write `<file>.<pid>.<uuid>.tmpdir/<file>.tmp` next to the
+      // real file and then rename. On Windows the watcher can hit EBUSY on that locked temp
+      // file, and an unhandled FSWatcher 'error' event kills the whole dev server. Ignoring
+      // the temp artifacts keeps the rename event (which is what HMR needs) and drops the noise.
+      ignored: ['**/*.tmpdir/**', '**/*.tmp'],
+    },
+  },
 })

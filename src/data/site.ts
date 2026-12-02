@@ -370,6 +370,7 @@ export const teamMembers: TeamMember[] = [
     avatar: 'https://q1.qlogo.cn/g?b=qq&nk=3539880658&s=640',
     socials: [
       { platform: 'QQ', icon: IconQq, url: 'https://wpa.qq.com/msgrd?v=3&uin=3966271157&site=qq&menu=yes' },
+      { platform: '邮箱', icon: IconMail, url: 'mailto:youran3539880658@163.com' },
     ],
   },
   {
